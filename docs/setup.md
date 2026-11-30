@@ -13,6 +13,10 @@ Use a test n8n instance supporting the node types and versions in the exports, i
 
 All exports are inactive. Keep them inactive while configuring resources.
 
+## Additional guide and edit worker exports
+
+`Travel Guide.json` and `Slideshow Edit Operation.json` are later standalone snapshots selected for the portfolio. Read [their dependency and integration notes](guide-and-edit-worker.md) before importing them. Travel Guide needs the shared photo selector and compact web search helpers, whose exports are outside this selection. The edit worker expects its later calling editor's operation contract. The four-workflow import order above describes the earlier slideshow snapshot.
+
 ## Configure integrations
 
 - Select your own Telegram, AI provider, Tavily, Pixabay and Google Sheets credentials wherever `CONFIGURE_CREDENTIAL` appears.
