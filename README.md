@@ -2,7 +2,7 @@
 
 API integrations · AI workflows
 
-I build n8n automations that connect research, AI content generation, media processing and human approval. My backend experience includes PHP, Laravel and MySQL, and I am studying Data Science.
+I build n8n automations that connect research, AI content generation, media processing and human approval.
 
 This portfolio contains four sanitized workflow exports from my content automation project and case studies explaining the implementation. The exports are inactive configuration templates. Credentials, account resources and subworkflow references need to be configured after import.
 
