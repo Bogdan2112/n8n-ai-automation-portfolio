@@ -1,0 +1,8 @@
+.env
+.env.*
+!.env.example
+node_modules/
+*.private.json
+*.local.json
+backups/
+executions/
