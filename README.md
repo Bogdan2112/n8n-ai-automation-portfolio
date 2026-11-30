@@ -1,6 +1,6 @@
-# n8n & AI Automation Portfolio
+# n8n Automation Portfolio
 
-**Bogdan Cozmolici** · Backend development · API integrations · AI workflows
+API integrations · AI workflows
 
 I build n8n automations that connect research, AI content generation, media processing and human approval. My backend experience includes PHP, Laravel and MySQL, and I am studying Data Science.
 
